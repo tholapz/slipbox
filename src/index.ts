@@ -1,6 +1,6 @@
 import { html, type Html } from "@thai/html";
 import { Elysia, t } from "elysia";
-import generatePayload from "promptpay-qr";
+import { generatePayload } from './generatePayload';
 import { loadBill, updateBill } from "./Bill";
 import { pageResponse } from "./pageResponse";
 import { pageScroller } from "./pageScroller";
